@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="200">
+  <defs>
+    <linearGradient id="panel-gradient" x1="0" y1="0" x2="1920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8e45c"/>
+      <stop offset="4%" stop-color="#10b793"/>
+      <stop offset="14%" stop-color="#1c71d8"/>
+      <stop offset="30%" stop-color="#373363"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1920" height="200" fill="url(#panel-gradient)"/>
+</svg>
